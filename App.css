@@ -1,0 +1,16 @@
+.trainer-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px auto;
+    width: 300px;
+}
+
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.booked {
+    color: red;
+    font-weight: bold;
+}
